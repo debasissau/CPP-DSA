@@ -8,6 +8,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/debasissau/CPP-DSA/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/debasissau/CPP-DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/debasissau/CPP-DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/debasissau/CPP-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/debasissau/CPP-DSA/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/debasissau/CPP-DSA/tree/master/0048-rotate-image) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/debasissau/CPP-DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/debasissau/CPP-DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/debasissau/CPP-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/debasissau/CPP-DSA/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/debasissau/CPP-DSA/tree/master/0189-rotate-array) |
@@ -132,6 +134,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/debasissau/CPP-DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/debasissau/CPP-DSA/tree/master/0018-4sum) |
 | [3731-find-missing-elements](https://github.com/debasissau/CPP-DSA/tree/master/3731-find-missing-elements) |
 ## Matrix
 |  |
