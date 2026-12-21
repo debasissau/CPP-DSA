@@ -5,7 +5,7 @@ public:
         for(int i=0;i<nums.size();i++){
             int comp=target-nums[i];
             if(mp.count(comp)){
-                return {i,mp[comp]};
+                return {mp[comp],i};
             }
             mp[nums[i]]=i;
         }
