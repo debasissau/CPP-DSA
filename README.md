@@ -75,6 +75,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/debasissau/CPP-DSA/tree/master/0020-valid-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/debasissau/CPP-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Tree
 |  |
@@ -124,6 +125,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/debasissau/CPP-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/debasissau/CPP-DSA/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/debasissau/CPP-DSA/tree/master/0020-valid-parentheses) |
 ## Enumeration
 |  |
 | ------- |
@@ -175,4 +177,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/debasissau/CPP-DSA/tree/master/0128-longest-consecutive-sequence) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/debasissau/CPP-DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
